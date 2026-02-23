@@ -135,7 +135,15 @@ Training outputs are saved to the directory specified by `--direc` (default: `ou
 If you use this code, please cite the associated paper:
 
 ```
-[Citation information to be added]
+@article{radulescu2026resource,
+  title={A Resource-Rational Account of Human Eye Movements During Immersive Visual Search},
+  author={Radulescu, Angela and van Opheusden, Bas and Callaway, Frederick and Griffiths, Thomas L and Hillis, James M},
+  journal={Open Mind},
+  volume={10},
+  pages={91--117},
+  year={2026},
+  publisher={MIT Press 255 Main Street, 9th Floor, Cambridge, Massachusetts 02142, USA~…}
+}
 ```
 
 ## License
